@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>C2 exam trainer</title>
+<meta name="robots" content="noindex"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="C2 trainer"><meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#180b11);--ink:light-dark(#241019,#f6e9ee);--mut:light-dark(#6b5560,#c0a5b0);--line:light-dark(#e4d8dd,#43252f);--wine:light-dark(#6d1031,#4c0b22);--pan:light-dark(#f8f2f4,#241219);--hi:light-dark(#ffe45c,#e9c92f);--act:light-dark(#6d1031,#ffb3c9);--ok:light-dark(#0b6b4f,#6fd6b1);--no:light-dark(#b3201f,#ff9a90)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1120px;margin:auto;padding-inline:max(16px,3vw)}h1,h2,h3{line-height:1.15;margin:0;font-weight:700}h1{font-size:clamp(30px,5vw,44px)}h2{font-size:24px;margin:34px 0 12px}h3{font-size:18px}p{margin:8px 0}
+[hidden]{display:none!important}button,input,select,textarea{font:inherit;color:inherit}a{color:var(--act)}
+button,.btn{min-height:44px;padding:9px 16px;border:1.5px solid var(--act);background:none;color:var(--act);border-radius:8px;font-weight:600;cursor:pointer;display:inline-block;text-decoration:none}
+button.main{background:var(--wine);border-color:var(--wine);color:#fff}button:disabled{opacity:.5;cursor:default}:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+input[type=text],input[type=date],select,textarea{font-size:16px;background:var(--bg);border:1.5px solid var(--mut);border-radius:6px;padding:7px 9px;min-height:40px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.mut{color:var(--mut);font-size:14px}.tag{font-size:13px;font-weight:600;padding:2px 8px;border-radius:5px;background:var(--pan);border:1px solid var(--line);white-space:nowrap}.tag.c{background:var(--hi);color:#241019;border-color:transparent}
+.ok{color:var(--ok);font-weight:600}.no{color:var(--no);font-weight:600}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--wine);color:#fff}header .w{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;padding-block:8px}header b{font-size:18px}nav{display:flex;overflow-x:auto;gap:2px;flex:1}nav a{flex:none;color:#fff;text-decoration:none;padding:10px 11px;border-radius:6px;font-weight:500}nav a[aria-current]{background:var(--hi);color:#241019}#sync{font-size:13px;opacity:.85}
+@media(max-width:700px){nav{order:3;flex:1 0 100%}header .w{justify-content:space-between}}
+main{padding-block:24px 80px;min-height:80vh}
+</style>
+<header><div class="w"><b>C2 trainer</b><nav id="nav" aria-label="Sections"></nav><span id="sync" role="status">Connecting</span></div></header>
+<main class="w" id="v"><h1>C2 trainer</h1><p>Loading your exercises.</p></main>
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:28px;align-items:end}.days{font-size:clamp(72px,13vw,132px);line-height:.85;font-weight:700;letter-spacing:-.04em}
+.sc{position:relative;padding-top:26px}.sc .r{display:grid;grid-template-columns:118px minmax(0,1fr);align-items:center;height:38px;font-weight:500;font-size:15px}.sc .b{height:16px;background:var(--pan);border:1px solid var(--line);position:relative}.sc .b i{position:absolute;inset:0 auto 0 0;background:var(--wine)}:root[data-theme=dark] .sc .b i{background:#d64d7c}.sc .b u{position:absolute;right:6px;top:-4px;font-size:13px;text-decoration:none;color:var(--mut)}.sc .b s{position:absolute;top:-4px;font-size:14px;text-decoration:none;font-weight:700;padding-left:6px}
+.sc .g{position:absolute;left:118px;right:0;top:0;bottom:0;pointer-events:none}.sc .g span{position:absolute;top:0;bottom:0;border-left:2px solid var(--ink);padding-left:5px;font-size:13px;font-weight:600;line-height:1.2;white-space:nowrap}.sc .g span.p{background:linear-gradient(var(--hi),var(--hi)) 0 0/100% 20px no-repeat;border-color:var(--hi)}:root .sc .g span.p{color:#241019}
+.next{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:30px}.next>div{background:var(--bg);padding:18px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}.next button{margin-top:auto}
+.list{border-top:1px solid var(--line)}.it{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px 14px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.bar{width:110px;height:10px;background:var(--pan);border:1px solid var(--line)}.bar i{display:block;height:100%;background:var(--ok)}
+.txt{font:18px/1.95 Literata,Georgia,serif;max-width:70ch;white-space:pre-line}.txt input{width:9.5em}.txt .n{font:600 13px Figtree;color:var(--mut)}.txt.rd{line-height:1.7}.q{padding:14px 0;border-top:1px solid var(--line)}.q label{display:flex;gap:9px;padding:6px 0;align-items:flex-start;cursor:pointer}.q input[type=radio]{width:20px;height:20px;margin-top:2px;flex:none;accent-color:#a11a4b}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:start}.two>.st{position:sticky;top:8px;max-height:96vh;overflow:auto}.sheet{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}.sheet.l{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}.sheet label{display:grid;grid-template-columns:30px minmax(0,1fr);align-items:center;font-weight:600}.sheet input,.sheet select{width:100%}.sheet .ex{grid-column:2;font-size:14px;font-weight:500}
+.card{max-width:720px;margin:20px auto;padding:clamp(18px,4vw,34px);border:1.5px solid var(--line);border-radius:12px}.card .s{font:21px/1.55 Literata,Georgia,serif;margin:10px 0 18px}.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.opts button{text-align:left;font-weight:500}.opts .y{background:var(--ok);color:var(--bg);border-color:var(--ok)}.opts .x{border-color:var(--no);color:var(--no)}
+textarea{width:100%;min-height:380px;font:17px/1.65 Literata,Georgia,serif}.fb{white-space:pre-line;background:var(--pan);padding:16px;border-radius:8px;margin-top:14px}.mk{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:12px 0}.mk b{display:block;font-size:30px;line-height:1}
+.clock{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums}.brief{white-space:pre-line;font-family:Literata,Georgia,serif;max-width:72ch}
+@media(max-width:760px){.hero,.two,.next{grid-template-columns:minmax(0,1fr)}.two>.st{position:static;max-height:none}.opts{grid-template-columns:minmax(0,1fr)}.sc .r{grid-template-columns:96px minmax(0,1fr)}.sc .g{left:96px}.it{grid-template-columns:minmax(0,1fr) auto}.it .bar{display:none}.it>:first-child{grid-column:1/-1}}
+</style>
+<style>
+#gate{position:fixed;inset:0;z-index:5;background:var(--wine);overflow:auto;display:grid;place-items:center;padding:20px 16px}#gate form{background:var(--bg);color:var(--ink);width:min(100%,400px);padding:clamp(22px,6vw,34px);border-radius:12px;display:grid;gap:14px}#gate h1{font-size:34px}#gate label{display:grid;gap:4px;font-weight:600}#gate input{font-size:16px;min-height:46px;padding:8px 10px;border:1.5px solid var(--mut);border-radius:6px;background:var(--bg);width:100%}#gate p{margin:0}#acc{padding-block:20px;border-top:1px solid var(--line)}
+</style>
+<div id="gate"><form id="gf"><h1>C2 trainer</h1><p class="mut" id="gi">Log in to load your progress.</p><label>Username<input id="gu" name="username" autocomplete="username" autocapitalize="off" autocorrect="off" spellcheck="false" required></label><label>Password<input id="gp" name="password" type="password" autocomplete="current-password" required></label><label id="gl" hidden>Sign-up code<input id="gc" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label><button class="main" id="gb">Log in</button><button type="button" id="gs">Create an account</button><p id="gm" class="no" role="alert"></p></form></div>
+<div class="w" id="acc" hidden><div class="row"><span>Logged in as <b id="an"></b></span><button id="lo">Log out</button></div><details style="margin-top:10px"><summary>Change password</summary><form id="pf" class="row" style="margin-top:8px"><input type="password" id="np" aria-label="New password" autocomplete="new-password" minlength="8" required placeholder="New password" style="font-size:16px;min-height:44px;padding:8px 10px"><button>Save</button><span id="pm" role="status"></span></form></details></div>
+<script src="supabase.js"></script><script src="logic.js"></script><script src="own.js"></script><script src="site.js"></script>
+</body></html>
